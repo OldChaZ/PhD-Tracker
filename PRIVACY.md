@@ -11,7 +11,9 @@ PhD Tracker has no sign-in, analytics, advertising SDK or developer-operated syn
 
 ## What can leave your device
 
-The **Open PhD Tracker** link uses GitHub Pages. [GitHub logs visitors’ IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). The tracker saves your entries in local storage and requests only its app files. Other sites published under the same GitHub Pages hostname share a browser origin. For a separate local copy, use the web ZIP. Back up your records before changing how you open the tracker.
+The **Open the web app** link uses GitHub Pages. [GitHub logs visitors’ IP addresses for security](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages). The tracker saves your entries in local storage and requests only its app files. Other sites published under the same GitHub Pages hostname share a browser origin. For a separate local copy, use the web ZIP. Back up your records before changing how you open the tracker.
+
+The signed Android app bundles its files and has no Internet or location permission. It uses system notifications and can reschedule reminders after a restart. Downloading the APK or an update connects your browser to GitHub. The app does not check for updates automatically.
 
 The local launcher listens only on this computer. It serves a fixed list of app files and keeps no access log. The address `127.0.0.1` always refers to the computer opening the app. The app uses bundled images, scripts and styles. Its content security policy blocks scripts from sending web requests. The offline cache fetches the app files from the address you opened.
 

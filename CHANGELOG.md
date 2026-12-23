@@ -1,8 +1,8 @@
 # PhD Tracker release notes
 
-## 1.2.0 · Source and web release
+## 1.2.0 · Android, web and source release
 
-The phone projects build the same tracker as the browser version. This release contains source and web files. Building for a phone requires Android Studio or Xcode.
+The signed Android APK was built from the same 1.2.0 source as the original web and source downloads. See [Android installation and updates](MOBILE.md#android). On iPhone you can use the web app or build the native project with Xcode.
 
 - Fresh installations start with an empty name. Existing profiles keep their display names.
 - The browser launcher runs only on the local computer. If you used the older Wi-Fi preview, export your records on the phone from the original address before switching.

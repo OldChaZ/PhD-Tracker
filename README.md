@@ -1,15 +1,18 @@
 # PhD Tracker
 
-## [Open PhD Tracker ↗](https://oldchaz.github.io/PhD-Tracker/)
+Track reading, writing, workouts and conferences without an account. Choose how you want to use PhD Tracker.
 
-Tap the link to start tracking your reading, writing, workouts and conferences. It opens directly on your phone or computer. No account, download or coding required.
+| Get PhD Tracker | What to expect |
+| --- | --- |
+| **[Download for Android (.apk)](https://github.com/OldChaZ/PhD-Tracker/releases/latest/download/PhD-Tracker.apk)** | Install the signed app on Android 8.0 or later. Works offline and supports reminders while closed. |
+| **[Open the web app ↗](https://oldchaz.github.io/PhD-Tracker/)** | Start immediately on iPhone, Android or a computer. No installation required. |
+| **[Download the source code (.zip)](https://github.com/OldChaZ/PhD-Tracker/releases/download/v1.2.0/PhD-Tracker-1.2.0-source.zip)** | Build or customize version 1.2.0. Includes Android Studio and Xcode projects, the web app and tests. |
 
-**Want an icon on your phone?** Open the link in your browser and follow the steps below before adding your first entry.
+**Android** · Open the downloaded **PhD-Tracker.apk** and tap **Install**. If Android asks for permission, check the download source first. [Installation and updates](MOBILE.md#android)
 
-- **iPhone** · In Safari, tap **Share → Add to Home Screen**. Turn on **Open as Web App** if shown, then tap **Add**.
-- **Android** · In Chrome, tap **⋮ → Install and create shortcut → Install**. Some versions show **Add to Home screen** or **Install app**.
+**iPhone** · Open the web app in Safari. Tap **Share → Add to Home Screen**, turn on **Open as Web App** if shown, then tap **Add**. Open the new icon once while online.
 
-Open the new icon once while online so the app can work offline. Records stay on that device. To move them, use **Settings → Export backup** in the original tracker, then **Restore backup** in the new one. [Privacy and backups](PRIVACY.md)
+**Already tracking?** The web app, earlier test APK and signed Android app have separate storage. Use **Settings → Export backup** in the original tracker and **Restore backup** in the new one. Check your entries before deleting anything. [Privacy and backups](PRIVACY.md)
 
 ![Overview with a fictional researcher's writing goals and daily activity](docs/images/overview.png)
 
@@ -46,12 +49,11 @@ Open [PhD Tracker on this computer](http://127.0.0.1:8765/). Press **Control+C**
 
 The screenshots use fictional records. Start by adding a book and logging a few pages. The bell sets daily reminders. For a rest timer, open **Exercise**.
 
-## Phone reminders and optional native apps
+## Phone reminders
 
-Browser reminders need the tracker open. For reminders while it is closed, use **Bell → Export to calendar** and import the file in your calendar. For built-in phone notifications, the source download includes two optional native projects for developers.
+In the Android app, tap the bell, choose your times and allow notifications. Browser reminders need the tracker open. For reminders while the web app is closed, use **Bell → Export to calendar** and import the file in your calendar.
 
-- **Android 8.0 or later** with a current Android System WebView. Open [android](android/) in Android Studio. See the [Android build and signing guide](android/README.md).
-- **iPhone with iOS 16 or later**. Open [PhDTracker.xcodeproj](ios/PhDTracker.xcodeproj) in Xcode on a Mac. See the [iPhone setup guide](ios/README.md).
+To build the native apps yourself, see the [Android build and signing guide](android/README.md) or [iPhone setup guide](ios/README.md). The iPhone project requires Xcode on a Mac.
 
 [User guide](docs/GUIDE.md) · [Phone setup and backup transfer](MOBILE.md) · [Privacy](PRIVACY.md) · [Release notes](CHANGELOG.md)
 

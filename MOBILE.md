@@ -1,8 +1,8 @@
 # PhD Tracker on your phone
 
-[Open PhD Tracker](https://oldchaz.github.io/PhD-Tracker/) in Safari on iPhone or Chrome on Android. You can [add it to your Home Screen](README.md) and use it without downloading any code. Launch the icon once online to prepare for offline use.
+[Install the signed Android app](#android) or [open the web app](https://oldchaz.github.io/PhD-Tracker/) in Safari on iPhone or Chrome on Android. No GitHub account is needed.
 
-The browser version needs to stay open for live reminders. For alerts while it is closed, use **Bell → Export to calendar** and import the file. The optional Android Studio and Xcode projects below support phone notifications.
+For a web app icon on iPhone, tap **Share → Add to Home Screen** in Safari. Enable **Open as Web App** if shown and tap **Add**. In Chrome on Android, open the **⋮** menu and choose **Install app** or **Add to Home screen**. Open the new icon once online to prepare for offline use. For alerts while the browser version is closed, use **Bell → Export to calendar** and import the file.
 
 ## Updating from a personal build
 
@@ -15,11 +15,19 @@ The public projects use `org.phdtracker.app`. A different identifier gives the n
 
 ## Android
 
-1. Extract the full source and [open the Android project](android/README.md#open-the-project). For personal testing, connect a phone or start an emulator, select it in Android Studio and choose **Run**.
-2. Use Android 8.0 or later with an up-to-date Android System WebView. Open **PhD Tracker** and use **Settings** to choose a name or restore a backup.
-3. If installing a separately distributed, signed APK, verify its source and checksum first. Keep Play Protect enabled. See [Google’s installation guidance](https://support.google.com/android/answer/9457058).
+Use Android 8.0 or later with an up-to-date Android System WebView.
+
+1. On your phone, [download PhD-Tracker.apk](https://github.com/OldChaZ/PhD-Tracker/releases/latest/download/PhD-Tracker.apk) from this project’s [GitHub release](https://github.com/OldChaZ/PhD-Tracker/releases/latest). You can find the [signing certificate fingerprint](android/README.md#official-android-release) in the Android guide.
+2. Tap the downloaded file. If Android asks, review the source and follow [Google’s instructions](https://support.google.com/android/answer/9457058) for allowing installs from that browser. Keep Play Protect enabled. If your phone blocks the installation, you can use the web app.
+3. Tap **Install**, then **Open**. You can turn off the browser’s installation permission again. Use the bell to set up notifications.
+
+**Updates are manual.** Back up your records, download the latest APK from the same link and tap **Update**. Keep the installed app in place. If Android asks you to uninstall it, stop and check your backup and the signing identity first.
+
+Developers can also [build from source](android/README.md#open-the-project).
 
 ## iPhone
+
+Use the web app for a quick start. The steps below are for building the optional native iPhone app on a Mac.
 
 1. Open [PhDTracker.xcodeproj](ios/PhDTracker.xcodeproj) in Xcode. Keep it inside the full project folder.
 2. To try it on the Mac first, choose an iPhone simulator and press **⌘R**.

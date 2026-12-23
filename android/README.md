@@ -1,8 +1,18 @@
 # PhD Tracker for Android
 
-This guide covers APKs you build locally to distribute directly. Version 1.2.0 uses application ID `org.phdtracker.app` and version code 4. It supports Android 8.0 and up with an up-to-date Android System WebView.
+## Official Android release
 
-**Already using the test APK?** Keep it installed while you make and test the signed release. Follow [Move from the test APK](#move-from-the-test-apk) before replacing it.
+[Download the signed APK](https://github.com/OldChaZ/PhD-Tracker/releases/latest/download/PhD-Tracker.apk) · [Phone installation and updates](../MOBILE.md#android)
+
+Version 1.2.0 uses application ID `org.phdtracker.app` and version code 4. It supports Android 8.0 and up with an up-to-date Android System WebView.
+
+The official **signing certificate SHA-256 fingerprint** is shown below. This identifies the signer across updates. Each APK has its own file checksum in the release assets.
+
+```text
+4cef49824cef5866a9d6ab66a97ef309dd41461d06364c2cf702a5d6a979f4c4
+```
+
+**Already using the test APK?** Keep it installed while you transfer your records. Follow [Move from the test APK](#move-from-the-test-apk) before replacing it.
 
 ## Open the project
 
@@ -11,6 +21,8 @@ This guide covers APKs you build locally to distribute directly. Version 1.2.0 u
 3. Use JDK 17 for Gradle. In **Tools → SDK Manager**, make sure Android SDK Platform 35 and Android SDK Build-Tools 35.0.0 are installed. Let the project finish syncing.
 
 ## Create a signed release APK
+
+These steps are for developers signing their own builds. Forks should choose their own application ID and signing key. Official updates must use the existing release key.
 
 1. Choose **Build → Generate Signed Bundle / APK → APK → Next** and select the **app** module.
 2. For your first public release, select **Create new** under **Key store path**. Save the new `.jks` file in a private location outside the project and release folders. Leave the existing Android debug key alone.
@@ -22,14 +34,14 @@ For subsequent releases, select your **existing release keystore and alias** in 
 
 ## Check the release
 
-From the folder holding the signed APK, run the following on a Mac using the default SDK location. Adjust the file name and installed Build-Tools version as needed.
+Download both `PhD-Tracker.apk` and `PhD-Tracker.apk.sha256` from the same [release](https://github.com/OldChaZ/PhD-Tracker/releases/latest). From their folder, run the following on a Mac using the default SDK location. Adjust the installed Build-Tools version as needed.
 
 ```sh
-"$HOME/Library/Android/sdk/build-tools/35.0.0/apksigner" verify --verbose --print-certs app-release.apk
-shasum -a 256 app-release.apk
+"$HOME/Library/Android/sdk/build-tools/35.0.0/apksigner" verify --verbose --print-certs PhD-Tracker.apk
+shasum -a 256 -c PhD-Tracker.apk.sha256
 ```
 
-Check that verification succeeds and the certificate belongs to your release key. Save the certificate’s SHA-256 fingerprint for comparison with later releases. The file checksum changes with each build. See the [apksigner reference](https://developer.android.com/tools/apksigner).
+Check that verification succeeds and the signer certificate SHA-256 digest matches the [official fingerprint](#official-android-release). The APK checksum changes when the file changes. See the [apksigner reference](https://developer.android.com/tools/apksigner).
 
 Try the signed APK on a spare device or emulator first. Check a fresh profile, offline use, progress after restarting, reminders and restoring a sample backup. Before sharing broadly, check [Android’s current developer verification requirements](https://developer.android.com/developer-verification) for your audience.
 

@@ -1,6 +1,6 @@
 # Release checklist
 
-Use this guide for a source and web release. Mobile installers have separate signing and device testing steps.
+Use this guide for a source, web and Android release. Mobile installers have separate signing and device testing steps.
 
 ## Prepare locally
 
@@ -41,6 +41,9 @@ The README opens the live app directly. GitHub Pages serves the root of the sepa
 
 ## Mobile distribution
 
-- Keep the development APK and unsigned builds out of the public downloads. For Android use a durable private release key, verify the signature, test on a device and publish a checksum for the signed file. See [Android signing and migration](../android/README.md).
+- For each Android update, keep the application ID and official signing key, increase the version code and test installation over the previous signed release with fictional records. Check the signing fingerprint against the [official Android release](../android/README.md#official-android-release).
+- Name the signed release asset `PhD-Tracker.apk` and include `PhD-Tracker.apk.sha256` generated with `shasum -a 256 PhD-Tracker.apk > PhD-Tracker.apk.sha256`. The README uses GitHub’s latest release link. Confirm both assets are present before marking a release as latest. Update the source and web ZIP links for the new version and verify all three choices after publication.
+
+- Keep development APKs, unsigned builds, signing keys and passwords out of the public downloads. See [Android signing and migration](../android/README.md).
 - The [iPhone project](../ios/README.md) supports personal builds through Xcode. A simulator build or an unsigned device build cannot be installed as a public iPhone release.
 - Test each phone with invented data, including notification delivery while locked, export, restore and upgrades. Review certificates, provisioning details and build paths in the final files before sharing. Keep private keys and credentials outside Git and outside the release folders.
