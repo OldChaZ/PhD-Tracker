@@ -31,6 +31,14 @@ If a binary asset changes, inspect it before updating [reviewed asset checksums]
 2. Review the rendered README, screenshots, file list, commit identity, automation permissions and test results on GitHub. Enable private vulnerability reporting if available. Confirm public visibility before inviting others to fork.
 3. Draft a [GitHub release](https://docs.github.com/en/repositories/releasing-projects-on-github/managing-releases-in-a-repository) for the approved commit. Use the version prefixed by `v`, for example `v1.2.0`. Add the relevant [release notes](../CHANGELOG.md), the checked source and web ZIPs and `SHA256SUMS`. Confirm the attached files and visibility before publishing.
 
+## Update the hosted tracker
+
+The README opens the live app directly. GitHub Pages serves the root of the separate `gh-pages` branch over HTTPS. A push to `main` alone leaves the live app unchanged.
+
+1. Prepare a separate checkout of `gh-pages`. From the reviewed release, copy only the browser files listed in `FILES` in [tools/serve.py](../tools/serve.py) and the MIT license. Keep the empty `.nojekyll` file. Check that no other files are tracked on this branch.
+2. Review the changes and the Git author, commit the web files and push `gh-pages`. Keep the same site address so returning users can reach their browser storage.
+3. Once deployment finishes, open the README link on a phone. Confirm it shows the tracker, add it to the Home Screen and check that a sample entry survives reopening offline. Verify the download link in the README points to the intended release. Forks hosting their own copy should update the links in the README and guides to point to their own site.
+
 ## Mobile distribution
 
 - Keep the development APK and unsigned builds out of the public downloads. For Android use a durable private release key, verify the signature, test on a device and publish a checksum for the signed file. See [Android signing and migration](../android/README.md).

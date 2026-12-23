@@ -1,6 +1,8 @@
 # PhD Tracker on your phone
 
-Both apps work offline and save records on the device. The public source includes the Android Studio and Xcode projects. You can also use the [browser version](README.md#try-it-in-a-browser).
+[Open PhD Tracker](https://oldchaz.github.io/PhD-Tracker/) in Safari on iPhone or Chrome on Android. You can [add it to your Home Screen](README.md) and use it without downloading any code. Launch the icon once online to prepare for offline use.
+
+The browser version needs to stay open for live reminders. For alerts while it is closed, use **Bell → Export to calendar** and import the file. The optional Android Studio and Xcode projects below support phone notifications.
 
 ## Updating from a personal build
 

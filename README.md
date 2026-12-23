@@ -1,12 +1,22 @@
 # PhD Tracker
 
-A daily research journal for doctoral students. Count pages and words, leave yourself a next step, plan workouts and keep a record of conference talks. The tracker runs on your device without an account or subscription.
+## [Open PhD Tracker ↗](https://oldchaz.github.io/PhD-Tracker/)
+
+Tap the link to start tracking your reading, writing, workouts and conferences. It opens directly on your phone or computer. No account, download or coding required.
+
+**Want an icon on your phone?** Open the link in your browser and follow the steps below before adding your first entry.
+
+- **iPhone** · In Safari, tap **Share → Add to Home Screen**. Turn on **Open as Web App** if shown, then tap **Add**.
+- **Android** · In Chrome, tap **⋮ → Install and create shortcut → Install**. Some versions show **Add to Home screen** or **Install app**.
+
+Open the new icon once while online so the app can work offline. Records stay on that device. To move them, use **Settings → Export backup** in the original tracker, then **Restore backup** in the new one. [Privacy and backups](PRIVACY.md)
 
 ![Overview with a fictional researcher's writing goals and daily activity](docs/images/overview.png)
 
-## Try it in a browser
+<details>
+<summary>Optional · Run a downloaded copy on your computer</summary>
 
-1. Download and unzip the source or web package. Keep the extracted files together.
+1. [Download the web ZIP](https://github.com/OldChaZ/PhD-Tracker/releases/download/v1.2.0/PhD-Tracker-1.2.0-web.zip) and extract it. Keep the extracted files together.
 2. Open **index.html** in a current browser for a quick look.
 3. For regular use, run the following command in the extracted folder with Python 3.9 or later. On Windows, use `py -3` in place of `python3`.
 
@@ -17,6 +27,8 @@ python3 tools/serve.py --no-browser
 Open [PhD Tracker on this computer](http://127.0.0.1:8765/). Press **Control+C** in the terminal to stop the server. On macOS you can also double-click **Start PhD Tracker.command**.
 
 **Where is my work saved?** Each browser profile, address and installed app keeps its own records. Opening the file directly uses different storage from the local server. Use **Settings → Export backup** before switching. Backups are plain-text JSON. Keep them private. **Restore backup** replaces the destination’s records.
+
+</details>
 
 ## What you can track
 
@@ -34,9 +46,9 @@ Open [PhD Tracker on this computer](http://127.0.0.1:8765/). Press **Control+C**
 
 The screenshots use fictional records. Start by adding a book and logging a few pages. The bell sets daily reminders. For a rest timer, open **Exercise**.
 
-## Mobile apps
+## Phone reminders and optional native apps
 
-Both apps bundle the shared interface and support local phone notifications. The source download includes the projects to build them. There is no automatic sync between devices.
+Browser reminders need the tracker open. For reminders while it is closed, use **Bell → Export to calendar** and import the file in your calendar. For built-in phone notifications, the source download includes two optional native projects for developers.
 
 - **Android 8.0 or later** with a current Android System WebView. Open [android](android/) in Android Studio. See the [Android build and signing guide](android/README.md).
 - **iPhone with iOS 16 or later**. Open [PhDTracker.xcodeproj](ios/PhDTracker.xcodeproj) in Xcode on a Mac. See the [iPhone setup guide](ios/README.md).

@@ -6,7 +6,11 @@ When you first open the app, the tracker is empty. You can enter a display name 
 
 ## Open the web version
 
-Use a current browser. For the local server, install Python 3.9 or later. On Windows you can use `py -3 tools/serve.py --no-browser` from the project directory. On macOS or Linux, run `python3 tools/serve.py --no-browser`. Open [PhD Tracker](http://127.0.0.1:8765/). Keep the same browser and address for subsequent sessions.
+[Open PhD Tracker](https://oldchaz.github.io/PhD-Tracker/) in your browser. On a phone, [add the tracker to your Home Screen](../README.md) before entering your first records. Open the icon once while online. If a shared link opens inside a messaging app, choose **Open in Safari** or **Open in Chrome** from its menu.
+
+### Optional local server
+
+To run a downloaded copy, install Python 3.9 or later. On Windows you can use `py -3 tools/serve.py --no-browser` from the project directory. On macOS or Linux, run `python3 tools/serve.py --no-browser`. Open [PhD Tracker on this computer](http://127.0.0.1:8765/). Keep the same browser and address for subsequent sessions.
 
 ### Optional Mac launcher
 
