@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f5">
+  <title>PhD Tracker</title>
+  <link rel="icon" href="icon.svg">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="progress.js"></script>
+  <script defer src="workout.js"></script>
+  <script defer src="reminders.js"></script>
+  <script defer src="calendar.js"></script>
+  <script defer src="mobile.js"></script>
+  <script defer src="alerts.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-head">
+    <div class="wrap bar">
+      <a class="brand" href="#overview"><img src="icon.svg" width="40" height="40" alt="">PhD Tracker</a>
+      <nav aria-label="Main"></nav>
+      <div class="account"></div>
+    </div>
+  </header>
+  <aside id="alerts" class="wrap" aria-label="Notifications" aria-live="polite"></aside>
+  <main id="main" class="wrap">
+    <noscript>Enable JavaScript to open your tracker.</noscript>
+  </main>
+  <dialog aria-labelledby="dialog-title" id="modal"></dialog>
+  <template id="license-text">
+MIT License
+
+Copyright (c) 2026 PhD Tracker contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+  </template>
+  <div id="notice" role="status"></div>
+</body>
+</html>

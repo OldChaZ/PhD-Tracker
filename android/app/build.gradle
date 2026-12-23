@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'org.phdtracker.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.phdtracker.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 4
+        versionName '1.2.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+// Package only the tracker, never the parent folder's backups, screenshots, or build outputs.
+def copyTracker = tasks.register('copyTracker', Sync) {
+    from(rootProject.projectDir.parentFile) {
+        include 'index.html', 'styles.css', 'app.js', 'progress.js', 'workout.js',
+                'alerts.js', 'mobile.js', 'reminders.js', 'calendar.js',
+                'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png',
+                'valley.webp', 'activities.webp'
+    }
+    into(layout.buildDirectory.dir('generated/tracker'))
+}
+android.sourceSets.main.assets.srcDir(layout.buildDirectory.dir('generated/tracker'))
+tasks.named('preBuild') { dependsOn(copyTracker) }

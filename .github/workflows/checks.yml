@@ -1,0 +1,35 @@
+name: Check PhD Tracker
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shared:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check JavaScript syntax
+        run: |
+          for script in *.js; do node --check "$script"; done
+      - name: Run shared tests
+        run: node --test tests/*.test.cjs
+      - name: Check privacy protections and local launcher
+        run: python3 -B -m unittest discover -s tests
+      - name: Build and inspect the source and web archives
+        run: python3 tools/package_release.py --check-tracked
+      - name: Verify packages
+        working-directory: dist
+        run: sha256sum -c SHA256SUMS

@@ -1,0 +1,281 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000001 /* AppDelegate.swift */; };
+		A10000000000000000000002 /* TrackerController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000002 /* TrackerController.swift */; };
+		A10000000000000000000003 /* TrackerNotifications.swift in Sources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000003 /* TrackerNotifications.swift */; };
+		A10000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000004 /* Assets.xcassets */; };
+		A10000000000000000000005 /* index.html in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000005 /* index.html */; };
+		A10000000000000000000006 /* styles.css in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000006 /* styles.css */; };
+		A10000000000000000000007 /* app.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000007 /* app.js */; };
+		A10000000000000000000008 /* workout.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000008 /* workout.js */; };
+		A10000000000000000000009 /* progress.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000009 /* progress.js */; };
+		A10000000000000000000010 /* reminders.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000010 /* reminders.js */; };
+		A10000000000000000000011 /* calendar.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000011 /* calendar.js */; };
+		A10000000000000000000012 /* alerts.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000012 /* alerts.js */; };
+		A10000000000000000000013 /* mobile.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000013 /* mobile.js */; };
+		A10000000000000000000014 /* icon.svg in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000014 /* icon.svg */; };
+		A10000000000000000000015 /* icon-192.png in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000015 /* icon-192.png */; };
+		A10000000000000000000016 /* icon-512.png in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000016 /* icon-512.png */; };
+		A10000000000000000000017 /* manifest.webmanifest in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000017 /* manifest.webmanifest */; };
+		A10000000000000000000018 /* activities.webp in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000018 /* activities.webp */; };
+		A10000000000000000000019 /* valley.webp in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000019 /* valley.webp */; };
+		A10000000000000000000020 /* sw.js in Resources */ = {isa = PBXBuildFile; fileRef = F10000000000000000000020 /* sw.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F10000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		F10000000000000000000002 /* TrackerController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TrackerController.swift"; sourceTree = "<group>"; };
+		F10000000000000000000003 /* TrackerNotifications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TrackerNotifications.swift"; sourceTree = "<group>"; };
+		F10000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		F10000000000000000000005 /* index.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = "index.html"; sourceTree = "<group>"; };
+		F10000000000000000000006 /* styles.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = "styles.css"; sourceTree = "<group>"; };
+		F10000000000000000000007 /* app.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "app.js"; sourceTree = "<group>"; };
+		F10000000000000000000008 /* workout.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "workout.js"; sourceTree = "<group>"; };
+		F10000000000000000000009 /* progress.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "progress.js"; sourceTree = "<group>"; };
+		F10000000000000000000010 /* reminders.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "reminders.js"; sourceTree = "<group>"; };
+		F10000000000000000000011 /* calendar.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "calendar.js"; sourceTree = "<group>"; };
+		F10000000000000000000012 /* alerts.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "alerts.js"; sourceTree = "<group>"; };
+		F10000000000000000000013 /* mobile.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "mobile.js"; sourceTree = "<group>"; };
+		F10000000000000000000014 /* icon.svg */ = {isa = PBXFileReference; lastKnownFileType = image.svg; path = "icon.svg"; sourceTree = "<group>"; };
+		F10000000000000000000015 /* icon-192.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-192.png"; sourceTree = "<group>"; };
+		F10000000000000000000016 /* icon-512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "icon-512.png"; sourceTree = "<group>"; };
+		F10000000000000000000017 /* manifest.webmanifest */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "manifest.webmanifest"; sourceTree = "<group>"; };
+		F10000000000000000000018 /* activities.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = "activities.webp"; sourceTree = "<group>"; };
+		F10000000000000000000019 /* valley.webp */ = {isa = PBXFileReference; lastKnownFileType = file; path = "valley.webp"; sourceTree = "<group>"; };
+		F10000000000000000000020 /* sw.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = "sw.js"; sourceTree = "<group>"; };
+		B10000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B10000000000000000000007 /* PhDTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PhDTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		B10000000000000000000006 = {
+			isa = PBXGroup;
+			children = (
+				B10000000000000000000004 /* PhDTracker */,
+				B10000000000000000000005 /* Shared web assets */,
+				B10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B10000000000000000000004 /* PhDTracker */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000001 /* AppDelegate.swift */,
+				F10000000000000000000002 /* TrackerController.swift */,
+				F10000000000000000000003 /* TrackerNotifications.swift */,
+				F10000000000000000000004 /* Assets.xcassets */,
+				B10000000000000000000008 /* Info.plist */,
+			);
+			path = PhDTracker;
+			sourceTree = "<group>";
+		};
+		B10000000000000000000005 /* Shared web assets */ = {
+			isa = PBXGroup;
+			children = (
+				F10000000000000000000005 /* index.html */,
+				F10000000000000000000006 /* styles.css */,
+				F10000000000000000000007 /* app.js */,
+				F10000000000000000000008 /* workout.js */,
+				F10000000000000000000009 /* progress.js */,
+				F10000000000000000000010 /* reminders.js */,
+				F10000000000000000000011 /* calendar.js */,
+				F10000000000000000000012 /* alerts.js */,
+				F10000000000000000000013 /* mobile.js */,
+				F10000000000000000000014 /* icon.svg */,
+				F10000000000000000000015 /* icon-192.png */,
+				F10000000000000000000016 /* icon-512.png */,
+				F10000000000000000000017 /* manifest.webmanifest */,
+				F10000000000000000000018 /* activities.webp */,
+				F10000000000000000000019 /* valley.webp */,
+				F10000000000000000000020 /* sw.js */,
+			);
+			name = "Shared web assets";
+			path = "..";
+			sourceTree = SOURCE_ROOT;
+		};
+		B10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (B10000000000000000000007 /* PhDTracker.app */,);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B10000000000000000000002 /* PhDTracker */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B10000000000000000000012;
+			buildPhases = (
+				B10000000000000000000009 /* Sources */,
+				B10000000000000000000011 /* Frameworks */,
+				B10000000000000000000010 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = PhDTracker;
+			productName = PhDTracker;
+			productReference = B10000000000000000000007 /* PhDTracker.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = { B10000000000000000000002 = {CreatedOnToolsVersion = 16.0; ProvisioningStyle = Automatic; }; };
+			};
+			buildConfigurationList = B10000000000000000000013;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base,);
+			mainGroup = B10000000000000000000006;
+			productRefGroup = B10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (B10000000000000000000002 /* PhDTracker */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B10000000000000000000011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B10000000000000000000010 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000004 /* Assets.xcassets */,
+				A10000000000000000000005 /* index.html */,
+				A10000000000000000000006 /* styles.css */,
+				A10000000000000000000007 /* app.js */,
+				A10000000000000000000008 /* workout.js */,
+				A10000000000000000000009 /* progress.js */,
+				A10000000000000000000010 /* reminders.js */,
+				A10000000000000000000011 /* calendar.js */,
+				A10000000000000000000012 /* alerts.js */,
+				A10000000000000000000013 /* mobile.js */,
+				A10000000000000000000014 /* icon.svg */,
+				A10000000000000000000015 /* icon-192.png */,
+				A10000000000000000000016 /* icon-512.png */,
+				A10000000000000000000017 /* manifest.webmanifest */,
+				A10000000000000000000018 /* activities.webp */,
+				A10000000000000000000019 /* valley.webp */,
+				A10000000000000000000020 /* sw.js */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B10000000000000000000009 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* AppDelegate.swift */,
+				A10000000000000000000002 /* TrackerController.swift */,
+				A10000000000000000000003 /* TrackerNotifications.swift */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B10000000000000000000014 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B10000000000000000000015 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B10000000000000000000016 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhDTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.phdtracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B10000000000000000000017 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PhDTracker/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks",);
+				MARKETING_VERSION = 1.2.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.phdtracker.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B10000000000000000000013 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (B10000000000000000000014 /* Debug */, B10000000000000000000015 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B10000000000000000000012 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (B10000000000000000000016 /* Debug */, B10000000000000000000017 /* Release */,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B10000000000000000000001 /* Project object */;
+}
